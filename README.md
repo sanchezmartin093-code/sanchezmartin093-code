@@ -1,20 +1,31 @@
 # Martín Sánchez Insfrán, MD
 
 **Internal Medicine & Critical Care specialist (Paraguay) · Approbation in preparation (Germany)**
-*Médico internista e intensivista paraguayo; construyo herramientas abiertas de datos y salud pública.*
+**Founder of [AMPARAL](https://amparal.com/) — clinic software for Paraguay.**
+*Médico internista e intensivista paraguayo; fundador de AMPARAL; construyo herramientas abiertas de datos y salud pública.*
 
 [Website](https://www.martinsanchez.de) · [ORCID](https://orcid.org/0000-0003-4138-9668) · [Email](mailto:sanchez.martin093@gmail.com)
 
 ---
+
+## Flagship project
+
+### [AMPARAL](https://amparal.com/) · [Live demo](https://demo.amparal.com/demo) · [App](https://app.amparal.com)
+
+Paraguayan clinical-management SaaS I founded in 2026: **reception & scheduling, electronic health records (SOAP, CIE-10, QR prescriptions) and SIFEN e-invoicing** in one system — local-first, so the clinic keeps working without internet or power.
+
+- SIFEN e-invoicing approved in production (DNIT) · first invoice 12/2026
+- Encrypted database per clinic (AES-256), role-based access, 2FA/passkeys, chained audit trail
+- Built for Paraguay's Ley 7593/2025 (in full force from 11/2027)
 
 ## About
 
 - **Physician** — Internal Medicine specialist (Universidad Nacional de Asunción, 2023), working continuously in adult intensive care since 2021 across three referral hospitals in Asunción.
 - **Licensure** — Preparing the German medical licensure (Fachsprachprüfung → Approbation); B2 Goethe certificate passed in 05/2026.
 - **Research** — Site investigator collaboration in the PRoFLUID trial (*JAMA*, 2026).
-- **Code** — Python, Rust and R to turn public data into reproducible, documented tools.
+- **Code** — Python, Rust and R for reproducible, documented tools.
 
-## Featured projects
+## Open-source projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
