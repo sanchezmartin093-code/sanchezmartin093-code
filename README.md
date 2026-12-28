@@ -29,7 +29,7 @@ Paraguayan clinical-management SaaS I founded in 2026 — **AMPARAL Portal** ([a
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Validador de RUC paraguayo](https://github.com/sanchezmartin093-code/ruc-paraguay)** · [demo](https://sanchezmartin093-code.github.io/ruc-paraguay/) | Open-source Paraguayan RUC check-digit validator & calculator (Módulo 11), zero-dependency ESM library and browser tool | JavaScript · Node.js |
+| **[Herramientas Paraguay](https://github.com/sanchezmartin093-code/ruc-paraguay)** · [RUC](https://sanchezmartin093-code.github.io/ruc-paraguay/) · [IVA](https://sanchezmartin093-code.github.io/ruc-paraguay/iva-paraguay/) | Open-source Paraguayan RUC check-digit validator (Módulo 11) and IVA 10%/5% calculator, zero-dependency ESM libraries and browser tools | JavaScript · Node.js |
 | **[Ára Alert](https://github.com/sanchezmartin093-code/ara-meteo-py)** · [ara-alert.com](https://www.ara-alert.com) | Open-source severe-weather nowcasting and early-warning prototype for Paraguay, with an agent-ready API (OpenAPI 3.1, MCP, CAP 1.2) | Rust · Svelte 5 · MapLibre |
 | **[Incendios_PY](https://github.com/sanchezmartin093-code/Incendios_PY)** | Reproducible geospatial ML pipeline for daily wildfire ignition and propagation modelling in Paraguay at 1 km² | Python · LightGBM · VIIRS · ERA5-Land |
 | **[Paraguay en Datos](https://github.com/sanchezmartin093-code/paraguay-en-datos)** | Empirical analyses and interactive visualisations on demography, security and health in Paraguay | R · Python · D3.js |
