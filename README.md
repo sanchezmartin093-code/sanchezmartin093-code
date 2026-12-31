@@ -63,13 +63,6 @@ Full list on [ORCID](https://orcid.org/0000-0003-4138-9668).
 
 ---
 
-## GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sanchezmartin093-code&show_icons=true&hide_title=true&hide=issues&rank_icon=github&theme=transparent)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanchezmartin093-code&layout=compact&hide_title=true&theme=transparent)
-
----
-
 ## Elsewhere
 
 - Website: <https://www.martinsanchez.de>
